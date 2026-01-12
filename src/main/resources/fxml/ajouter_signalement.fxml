@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.AjouterSignalementController">
+   <top>
+      <VBox alignment="CENTER" spacing="10.0">
+         <padding>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="30.0" />
+         </padding>
+         <children>
+            <Label text="Signaler un problème" style="-fx-font-size: 28px; -fx-font-weight: bold;">
+               <font>
+                  <Font name="Arial Bold" size="28.0" />
+               </font>
+            </Label>
+            <Label text="Remplissez le formulaire ci-dessous pour signaler un problème urbain" style="-fx-text-fill: #666666;" />
+         </children>
+      </VBox>
+   </top>
+   <center>
+      <VBox alignment="CENTER" spacing="20.0">
+         <padding>
+            <Insets bottom="30.0" left="50.0" right="50.0" top="30.0" />
+         </padding>
+         <children>
+            <GridPane alignment="CENTER" hgap="15.0" vgap="20.0" style="-fx-background-color: #f9f9f9; -fx-background-radius: 10;">
+               <padding>
+                  <Insets bottom="30.0" left="40.0" right="40.0" top="30.0" />
+               </padding>
+               <children>
+                  <Label text="Titre du problème *" style="-fx-font-weight: bold;" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                  <TextField fx:id="txtTitre" prefWidth="450.0" promptText="Ex: Nid-de-poule sur la route principale" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+                  
+                  <Label text="Description" style="-fx-font-weight: bold;" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                  <TextArea fx:id="txtDescription" prefRowCount="6" prefWidth="450.0" wrapText="true" promptText="Décrivez le problème en détail..." GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                  
+                  <Label text="Localisation *" style="-fx-font-weight: bold;" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                  <TextField fx:id="txtLocalisation" prefWidth="450.0" promptText="Ex: Rue de la République, 75001 Paris" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+                  
+                  <Label text="Catégorie *" style="-fx-font-weight: bold;" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+                  <ComboBox fx:id="comboCategorie" prefWidth="450.0" promptText="Sélectionnez une catégorie" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+                  
+                  <Label text="Photo" style="-fx-font-weight: bold;" GridPane.columnIndex="0" GridPane.rowIndex="4" />
+                  <HBox spacing="15.0" alignment="CENTER_LEFT" GridPane.columnIndex="1" GridPane.rowIndex="4">
+                     <children>
+                        <Label fx:id="labelPhoto" text="Aucune photo sélectionnée" style="-fx-text-fill: #666666;" />
+                        <Button fx:id="btnChoisirPhoto" onAction="#handleChoisirPhoto" text="📷 Choisir une photo" style="-fx-background-color: #2196F3; -fx-text-fill: white;" />
+                     </children>
+                  </HBox>
+               </children>
+            </GridPane>
+            <Label text="* Champs obligatoires" style="-fx-text-fill: #999999; -fx-font-size: 12px;" />
+         </children>
+      </VBox>
+   </center>
+   <bottom>
+      <HBox alignment="CENTER" spacing="20.0">
+         <padding>
+            <Insets bottom="30.0" left="30.0" right="30.0" top="20.0" />
+         </padding>
+         <children>
+            <Button fx:id="btnRetour" onAction="#handleRetour" prefHeight="45.0" prefWidth="180.0" text="← Retour" style="-fx-font-size: 14px;" />
+            <Button fx:id="btnEnvoyer" onAction="#handleEnvoyer" prefHeight="45.0" prefWidth="180.0" text="✓ Envoyer le signalement" style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold;" />
+         </children>
+      </HBox>
+   </bottom>
+</BorderPane>

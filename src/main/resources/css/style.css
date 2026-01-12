@@ -1,0 +1,38 @@
+.title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.button {
+    -fx-font-size: 14px;
+}
+
+.button:hover {
+    -fx-opacity: 0.8;
+}
+
+#btnSignaler {
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: white;
+}
+
+#btnMesSignalements {
+    -fx-background-color: #2196F3;
+    -fx-text-fill: white;
+}
+
+#btnAdmin {
+    -fx-background-color: #FF9800;
+    -fx-text-fill: white;
+}
+
+#btnEnvoyer {
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: white;
+}
+
+#btnSauvegarder {
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: white;
+}
+
